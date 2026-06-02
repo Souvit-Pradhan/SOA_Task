@@ -1,0 +1,5 @@
+mkdir - create folder
+cd - change directory
+ls - list files and folders
+pwd - show current directory
+touch - create files

@@ -1,0 +1,9 @@
+What is Linux
+
+Linux is an open-source operating system used for servers, programming, and system administration.
+
+Three commands learned
+
+mkdir
+cd
+ls
